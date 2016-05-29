@@ -6,4 +6,5 @@ Welcome to the oh-my-keyboard wiki!
 * Bluetooth Transmitter.
 * 25 series SPI Flash ROM 4MB.
 * one USB Device mini USB adapter female
+* UART serial debug information output port 
 * one USB Host USB adapter female type A (for keyboard self benchmark)
