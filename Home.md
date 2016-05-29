@@ -5,6 +5,7 @@ Welcome to the oh-my-keyboard wiki!
 * 2.4G Wireless Transmitter.
 * Bluetooth Transmitter.
 * 25 series SPI Flash ROM 4MB.
-* one USB Device mini USB adapter female
+* USB device mini-B female adapter 
 * UART serial debug information output port 
-* one USB Host USB adapter female type A (for keyboard self benchmark)
+* An SD/SDIO/MMC host interface
+* USB host type-A female adapter  (for keyboard self benchmark)
