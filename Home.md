@@ -8,5 +8,6 @@ Welcome to the oh-my-keyboard wiki!
 * 25 series SPI Flash ROM 4MB.
 * USB device mini-B female adapter 
 * UART serial debug information output port 
+* serial port for thinkpad trackpoint stick.
 * An SD/SDIO/MMC host interface
 * USB host type-A female adapter  (for keyboard self benchmark)
